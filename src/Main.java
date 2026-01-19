@@ -28,6 +28,12 @@ public class Main {
         System.out.println("Ingrese la calificacion de la proyecto: ");
         Double proyecto = teclado.nextDouble();
 
+        //Calcular el promedio
+        Double promedio = (tarea+evaluacion+proyecto)/3;
+
+        //Mostrar los resultados en la pantalla
+        System.out.println("El promedio del alumno " + nombre + " es: " +promedio);
+
 
 
 
